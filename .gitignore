@@ -50,3 +50,4 @@ next-env.d.ts
 /blender/__pycache__/
 /blender/build.log
 /blender/*.log
+.omc/
