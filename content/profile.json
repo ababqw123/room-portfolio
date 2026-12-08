@@ -1,0 +1,11 @@
+{
+  "name": "안재영",
+  "role": "Full-Stack Developer",
+  "tagline": "새로운 경험을 추구하는 개발자",
+  "links": [
+    { "label": "ababqw123@naver.com", "href": "mailto:ababqw123@naver.com" },
+    { "label": "GitHub", "href": "https://github.com/ababqw123" },
+    { "label": "Blog", "href": "https://startedev-jay.tistory.com" },
+    { "label": "Notion", "href": "https://development-jay.notion.site/41cc7de326d94c638c7ad7d4e77ef4de" }
+  ]
+}

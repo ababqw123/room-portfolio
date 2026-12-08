@@ -1,0 +1,45 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #07090f;
+  color: #e8e6e1;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  overflow: hidden;
+}
+
+.stage {
+  position: fixed;
+  inset: 0;
+}
+
+a {
+  color: inherit;
+}
+.stage canvas { touch-action: none; } /* drag-to-look must not scroll or zoom the page */
+
+/* speech bubble over a poked prop (components/PopProps.tsx) */
+.pop-bubble {
+  padding: 6px 12px;
+  border-radius: 14px;
+  background: #fffaf0;
+  color: #3b2f2a;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px #0004;
+  animation: pop-in 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes pop-in {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}

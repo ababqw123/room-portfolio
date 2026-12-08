@@ -1,0 +1,169 @@
+/* A page is a fixed 400×560 px sheet; PageMeasure uses the same class so pagination matches what is drawn. */
+.page {
+  position: relative;
+  width: 400px;
+  height: 560px;
+  padding: 36px 34px 44px;
+  overflow: hidden;
+  background: #f4eedf;
+  color: #2b2622;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere; /* long URLs/tokens must stay inside the page */
+  word-break: keep-all;
+}
+
+.bookTitle {
+  margin: 0 0 20px;
+  font-size: 26px;
+  letter-spacing: -0.02em;
+}
+
+.entryTitle {
+  margin: 0 0 6px;
+  font-size: 19px;
+  line-height: 1.3;
+}
+
+.heading {
+  margin: 12px 0 6px;
+  font-size: 15px;
+}
+
+.meta {
+  margin: 0 0 10px;
+  color: #7a6f63;
+  font-size: 12px;
+}
+
+.text {
+  margin: 0 0 10px;
+}
+
+.bullets {
+  margin: 0 0 10px;
+  padding-left: 18px;
+}
+
+.bullets li {
+  margin-bottom: 4px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0 0 10px;
+}
+
+.tags span {
+  padding: 1px 7px;
+  border: 1px solid #cbbfa9;
+  border-radius: 999px;
+  font-size: 11px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 6px 0 0;
+}
+
+.links a {
+  color: #2f4a7a;
+  font-weight: 600;
+}
+
+.toc {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc button {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border: 0;
+  border-bottom: 1px dotted #cbbfa9;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.toc button:hover,
+.toc button:focus-visible {
+  color: #8b3a3a;
+}
+
+.tocPage {
+  color: #7a6f63;
+}
+
+.pageNumber {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #9a8f82;
+  font-size: 11px;
+}
+
+.measure {
+  position: fixed;
+  left: -10000px;
+  top: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.controls {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.controls button {
+  padding: 10px 16px;
+  border: 1px solid #ffffff33;
+  border-radius: 999px;
+  background: #0b0e16cc;
+  color: #f1ede4;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.controls button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.timeToggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  background: #0b0e16aa;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.timeToggle:hover {
+  transform: scale(1.1) rotate(-10deg);
+}

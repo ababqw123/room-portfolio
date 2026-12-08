@@ -1,0 +1,64 @@
+.screen {
+  padding: 34px 40px;
+  background: radial-gradient(120% 90% at 30% 20%, #16223d 0%, #0a0f1c 70%);
+  color: #d7e3ff;
+  font-family: "Cascadia Code", Consolas, "Malgun Gothic", monospace;
+  overflow: hidden;
+  user-select: text;
+}
+
+.prompt {
+  margin: 0 0 14px;
+  color: #6fd08c;
+  font-size: 18px;
+}
+
+.name {
+  margin: 0;
+  font-size: 46px;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.role {
+  margin: 4px 0 0;
+  font-size: 20px;
+  color: #8fb3ff;
+}
+
+.tagline {
+  margin: 8px 0 22px;
+  font-size: 18px;
+  color: #c9d4ee;
+}
+
+.links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 18px;
+}
+
+.links a {
+  color: #ffd27a;
+  text-decoration: none;
+}
+
+.links a::before {
+  content: "→ ";
+  color: #6fd08c;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  text-decoration: underline;
+}
+
+.hint {
+  margin: 22px 0 0;
+  font-size: 15px;
+  color: #7f8aa6;
+}

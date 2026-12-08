@@ -1,0 +1,55 @@
+{
+  "id": "about",
+  "title": "About",
+  "color": "#b07a2a",
+  "entries": [
+    {
+      "id": "intro",
+      "title": "소개",
+      "blocks": [
+        { "kind": "heading", "text": "“실무에서 바로 쓰이는 시스템을, 끝까지 책임지고 만듭니다.”" },
+        { "kind": "text", "text": "모니터링·정산·업무 자동화·ERP 백오피스 등 실무에서 바로 쓰이는 시스템을 설계하고 구축해 온 5년차 개발자입니다." },
+        { "kind": "text", "text": "주언어는 TypeScript이며 Next.js / React와 NestJS를 주로 사용합니다. Backend 중심이지만 Frontend, DB, 인프라, 배포 자동화까지 서비스 전체 흐름을 다룹니다." },
+        { "kind": "bullets", "items": [
+          "ERP 도입으로 업무 인력 약 80% 시스템 활용 전환 (망고카)",
+          "정산 수작업 시간 70% 단축 (YLAB)",
+          "불필요한 모니터링 알림 50% 감소 (ITOMS)",
+          "Spring → NestJS, Next.js Server Action → NestJS 구조 전환 2회"
+        ] }
+      ]
+    },
+    {
+      "id": "stack",
+      "title": "기술 스택",
+      "blocks": [
+        { "kind": "heading", "text": "Language" },
+        { "kind": "tags", "items": ["TypeScript", "JavaScript (ES6+)", "Java", "Python", "C#"] },
+        { "kind": "heading", "text": "Front-End" },
+        { "kind": "tags", "items": ["React", "Next.js", "React Native / Expo", "PWA", "MUI", "Bootstrap", "HTML / CSS"] },
+        { "kind": "heading", "text": "Back-End" },
+        { "kind": "tags", "items": ["Node.js", "NestJS", "Express.js", "Spring", "FastAPI", "ASP.NET", "GraphQL", "Drizzle ORM"] },
+        { "kind": "heading", "text": "Database" },
+        { "kind": "tags", "items": ["PostgreSQL", "MariaDB / MySQL", "MongoDB", "Oracle", "Redis"] },
+        { "kind": "heading", "text": "Infra · DevOps" },
+        { "kind": "tags", "items": ["Docker", "GitHub Actions", "Azure", "Oracle Cloud", "Vercel", "Nginx Proxy Manager", "Prometheus · Grafana"] },
+        { "kind": "heading", "text": "Tools" },
+        { "kind": "tags", "items": ["Git / GitHub", "Jira · Slack", "Claude Code", "Playwright E2E", "Keycloak", "Electron", "VS Code Extension API"] }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "학력 · 자격증 · 교육",
+      "blocks": [
+        { "kind": "heading", "text": "학력" },
+        { "kind": "bullets", "items": ["대구대학교 (경산) 전자전기공학과 졸업 · 2013.03 ~ 2019.02"] },
+        { "kind": "heading", "text": "자격증" },
+        { "kind": "bullets", "items": ["정보처리기사 · 한국산업인력공단 · 2021.08", "SQL 개발자 (SQLD) · 한국데이터산업진흥원 · 2021.12"] },
+        { "kind": "heading", "text": "교육" },
+        { "kind": "bullets", "items": [
+          "C# 기반 MES SW개발자 양성과정 · 한국소프트웨어산업협회 · 2022.02 ~ 2022.05",
+          "바로 써먹는 풀스택 기초 (JavaScript · Python) · goormedu · 2021.12 ~ 2022.02"
+        ] }
+      ]
+    }
+  ]
+}

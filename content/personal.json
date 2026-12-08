@@ -1,0 +1,86 @@
+{
+  "id": "personal",
+  "title": "개인 프로젝트 & 오픈소스",
+  "color": "#3d6b4a",
+  "entries": [
+    {
+      "id": "barlog",
+      "title": "barlog (오늘 한잔)",
+      "blocks": [
+        { "kind": "meta", "text": "2026.05 ~ 진행 중 · Full-Stack (단독 개발)" },
+        { "kind": "text", "text": "냉장고·홈 바에 보유한 술과 재료를 등록하면, 지금 바로 만들 수 있는 칵테일 레시피를 추천·검색해 주는 칵테일 공유 서비스." },
+        { "kind": "tags", "items": ["React Native", "Expo", "TypeScript", "NestJS", "MariaDB", "Docker", "Vercel", "Gemini API"] },
+        { "kind": "bullets", "items": [
+          "보유 재료 연계 실시간 매칭 추천 (도수·맛·술 종류별 검색)",
+          "사용자 레시피·재료 등록(관리자 승인) 및 Gemini API로 등록 요청 1차 검증",
+          "좋아요 기반 인기 레시피, 계층형 답글",
+          "Docker & GitHub Actions CI, Play Store 비공개 테스트 진행 중"
+        ] },
+        { "kind": "links", "links": [{ "label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.checkran.barlog" }] }
+      ]
+    },
+    {
+      "id": "pixel-agents",
+      "title": "OpenCode Pixel Agents",
+      "blocks": [
+        { "kind": "meta", "text": "2026.05 ~ 2026.06 · VS Code Extension (단독 개발)" },
+        { "kind": "text", "text": "AI 코딩 에이전트(OpenCode) 세션을 픽셀아트 가상 오피스의 애니메이션 캐릭터로 시각화하는 VS Code 확장 프로그램." },
+        { "kind": "tags", "items": ["TypeScript", "VS Code Extension API", "React 19", "Vite 7", "Canvas 2D", "esbuild", "SSE"] },
+        { "kind": "bullets", "items": [
+          "OpenCode 로컬 서버 HTTP API + SSE 기반 실시간 세션 모니터링, 1세션 1캐릭터 매핑",
+          "VS Code 창별 서버 포트 자동 감지, 프로젝트 재오픈 시 에이전트 자동 복원",
+          "캐릭터 FSM 기반 idle/walk/type/read 애니메이션, 픽셀 퍼펙트 Canvas 렌더링",
+          "가구·바닥·벽 레이아웃 에디터 (Undo/Redo, JSON Import/Export)"
+        ] },
+        { "kind": "links", "links": [
+          { "label": "GitHub", "href": "https://github.com/ababqw123/open_pixel-agents-test" },
+          { "label": "VS Code Marketplace", "href": "https://marketplace.visualstudio.com/items?itemName=develop-jay.opencode-pixel-agents" }
+        ] }
+      ]
+    },
+    {
+      "id": "wedding-app",
+      "title": "예식장 통합 관리 서비스",
+      "blocks": [
+        { "kind": "meta", "text": "2023.12 ~ 2024.04 · Full-Stack (단독 개발)" },
+        { "kind": "text", "text": "예식장·홀 관리, 예식 등록 시 모바일 청첩장 자동 생성, QR 기반 키오스크 축의금·식권 처리까지 지원하는 예식 업체용 서비스." },
+        { "kind": "tags", "items": ["Next.js", "NestJS", "TypeScript", "MongoDB", "MUI", "PWA", "Docker", "Oracle Cloud", "Vercel"] },
+        { "kind": "bullets", "items": [
+          "예식장/홀 관리 및 예식 일정 등록, 모바일 청첩장 자동 생성 (카카오맵 연동)",
+          "청첩장 사전 등록 → QR 발급 → 키오스크 스캔으로 축의금 제출·식권 확인",
+          "확인용 계정으로 축의금 명단·금액·식권 수량 조회",
+          "Docker + GitHub Actions CI, Docker Hub 이미지 저장"
+        ] },
+        { "kind": "links", "links": [{ "label": "GitHub", "href": "https://github.com/ababqw123/wedding-app" }] }
+      ]
+    },
+    {
+      "id": "search-field",
+      "title": "@jaeyeong/nestjs-graphql-search-field",
+      "blocks": [
+        { "kind": "meta", "text": "2026.11 · 오픈소스 npm 패키지" },
+        { "kind": "text", "text": "NestJS GraphQL 입력 필드에 검색 조건을 데코레이터로 선언하면 TypeORM where 조건을 자동 생성하는 라이브러리." },
+        { "kind": "bullets", "items": [
+          "EQUAL · LIKE · DATE_BETWEEN · IN · IS_NULL · NOT · NOT_IN, 조인 컬럼 지원",
+          "TypeScript, CJS·ESM 동시 배포, GitHub Actions CI"
+        ] },
+        { "kind": "links", "links": [
+          { "label": "GitHub", "href": "https://github.com/ababqw123/nestjs-graphql-search-field" },
+          { "label": "npm", "href": "https://www.npmjs.com/package/@jaeyeong/nestjs-graphql-search-field" }
+        ] }
+      ]
+    },
+    {
+      "id": "week-utils",
+      "title": "@jaeyeong/week-utils",
+      "blocks": [
+        { "kind": "meta", "text": "2026.11 · 오픈소스 npm 패키지" },
+        { "kind": "text", "text": "월 주차와 ISO 8601 주차를 UTC/KST 기준으로 계산하는, 의존성 없는 TypeScript 라이브러리." },
+        { "kind": "links", "links": [
+          { "label": "GitHub", "href": "https://github.com/ababqw123/week-utils" },
+          { "label": "npm", "href": "https://www.npmjs.com/package/@jaeyeong/week-utils" }
+        ] }
+      ]
+    }
+  ]
+}

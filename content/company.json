@@ -1,0 +1,329 @@
+{
+  "id": "company",
+  "title": "회사 프로젝트",
+  "color": "#2f4a7a",
+  "entries": [
+    {
+      "id": "mangocar-erp",
+      "title": "중고차 수출 플랫폼 백오피스 (사내 ERP)",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "망고카 · 2026.08 ~ 2026.11 · Full-Stack · 개발자 2명, PM 1명 · 기여도 30%"
+        },
+        {
+          "kind": "text",
+          "text": "중고차·전기차 수출 업무 전 과정(오퍼·견적·매입·검수·탁송·재고·SR·포워딩·인보이스·재무·세금계산서)을 관리하는 Next.js 기반 백오피스. Excel 시트로 운영하던 업무를 ERP로 이관해 실서비스에 도입했습니다."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "Next.js",
+            "TypeScript",
+            "Drizzle ORM",
+            "TypeORM",
+            "PostgreSQL",
+            "NestJS",
+            "Flagsmith",
+            "Playwright",
+            "GitHub Actions",
+            "Azure"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "실서비스 도입 — 전체 업무 인력의 약 80%가 Excel에서 ERP 활용으로 전환",
+            "재무·매입·검수·인보이스·포워딩·SR·차량운영 도메인 화면과 Server Action 개발",
+            "외부 시스템 제공용 Route Handler API (검수완료·매출 데이터, 기준환율)",
+            "매입요청 슬랙 알림, 견적·배차 문자(LMS), @개인·@팀 멘션 알림",
+            "레거시 운영 시트 → DB 이관 규칙 정리 및 이관·정정 SQL 작성",
+            "Drizzle 스키마·마이그레이션 관리, 도메인별 Playwright E2E 작성",
+            "Flagsmith 기능 플래그로 무중단 전환하며 NestJS API 서버 분리 — 12개 도메인 이관, Swagger 문서화 후 프론트 연결 전 단계에서 인계"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nview",
+      "title": "NVIEW — UE 스트리밍 서비스",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "앤뉴 · 2026.03 ~ 2026.06 · Backend, Launcher 개발 · 기여도 15%"
+        },
+        {
+          "kind": "text",
+          "text": "Unreal Engine 기반 픽셀 스트리밍 서비스의 백엔드, 로컬 런처, 관리자 페이지."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "Express.js",
+            "TypeScript",
+            "Redis",
+            "Nginx Proxy Manager",
+            "Node.js"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "Redis를 사용한 스트리밍용 클라우드(인스턴스) 관리 기능",
+            "로컬 스트리밍 서비스를 위한 Launcher 개발",
+            "Nginx Proxy Manager 연동으로 스트리밍 실행 후 도메인 자동 등록",
+            "ADMIN 페이지 (라이선스 등록, 런처 등록 및 프로젝트 연동)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ttukttak",
+      "title": "뚝딱 — 인테리어 AI 서비스",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "앤뉴 · 2026.03 ~ 2026.06 · Backend 개발 · 기여도 15%"
+        },
+        {
+          "kind": "text",
+          "text": "아파트 단지·도면과 사용자 체크리스트를 바탕으로 AI가 인테리어 제품을 추천하는 플랫폼의 서비스 백엔드 및 B2B 파트너 백엔드."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "Express.js",
+            "NestJS",
+            "TypeScript",
+            "RAG API 연동",
+            "OAuth"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "회원가입, 로컬 로그인 및 네이버·구글·카카오 OAuth 연동",
+            "단지 및 도면 CRUD API",
+            "체크리스트를 AI(RAG) 서버 요청 형식으로 변환·전달하고 추천 제품을 저장·제공하는 API",
+            "체크리스트 작성 및 저장 기능",
+            "파트너스(B2B) 및 Admin API (NestJS)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ylab",
+      "title": "YLAB 정산 시스템 (SI)",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "인포플라 · 2024.10 ~ 2025.07 · Backend · DB 설계 · FE 2명, BE 2명 · 기여도 25%"
+        },
+        {
+          "kind": "text",
+          "text": "파트너·매입/매출·작품 관리 등 정산 업무를 총괄하는 콘텐츠 정산 관리 시스템."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "NestJS",
+            "Next.js",
+            "TypeScript",
+            "MariaDB",
+            "GraphQL",
+            "Redis"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "전체 DB 구조 설계 — 정산 정책 변경에 빠르게 대응 가능한 유연한 구조",
+            "파트너·기초데이터 API, 매입/매출 CRUD 및 연관 로직 API",
+            "매출/매입 데이터 기반 정산 보고서 자동 생성 API",
+            "국가별 세금 규칙 엔진으로 수작업 정산 시간 70% 단축",
+            "MG 등 항목별 자동 계산 로직으로 정산 정확도 향상",
+            "정산서 및 파트너·작품별 대시보드 API"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selto",
+      "title": "업무 자동화 시스템 Selto",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "인포플라 · 2025.08 ~ 2026.02 · Backend 및 Agent 개발 · FE 1명, BE 2명, Agent 4명 · 기여도 20%"
+        },
+        {
+          "kind": "text",
+          "text": "사용자의 마우스·키보드 움직임을 인식·학습해 재현하는 업무 자동화(RPA) 시스템. AI로 UI 위치나 형태가 변해도 자동화가 가능합니다."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "NestJS",
+            "Next.js",
+            "MariaDB",
+            "Electron",
+            "Python",
+            "FastAPI",
+            "Toss Payments",
+            "PayPal"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "Credit(이용권) 전반의 Agent · Backend 로직 및 API",
+            "B2C용 Toss Payments · PayPal 결제 모듈 및 자동(정기) 결제",
+            "FastAPI(Python) 기반 자동화 Agent 개발",
+            "Agent 동작 및 학습 Agent 기능 추가/수정"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itoms",
+      "title": "웹모니터링 관리 시스템 (ITOMS)",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "인포플라 · 2024.11 ~ 2026.02 · Backend 유지보수 및 기능 개선 · 기여도 10%"
+        },
+        {
+          "kind": "text",
+          "text": "웹 서비스 상태를 스케줄 기반으로 모니터링하고 장애를 알리는 관리 시스템."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "Express.js",
+            "NestJS",
+            "TypeScript",
+            "Python"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "모니터링 실패 / 스케줄 만료 시 자동 메일 알림",
+            "에러 타입별 알림 예외처리로 불필요한 알림 50% 감소",
+            "대시보드 리팩토링으로 조회 성능과 안정성 향상"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-ocr",
+      "title": "AI OCR 백오피스",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "인포플라 · 2025.04 ~ 2025.05 · Full-Stack · 기여도 20%"
+        },
+        {
+          "kind": "text",
+          "text": "이미지·문서 인식 결과를 관리하는 AI OCR 백오피스와 크롬 확장 OCR 기능."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "Next.js",
+            "NestJS",
+            "TypeScript",
+            "Chrome Extension"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "이미지 인식 및 데이터 분류 자동화",
+            "필수/제외 단어 관리로 문서 인식 정확도 향상",
+            "크롬 확장 OCR 기능 도입",
+            "UI/UX 개선 및 DB 설계"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hawkeye",
+      "title": "HawkEye — DB/보안제품 모니터링",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "데이타뱅크 · 2022.06 ~ 2024.09 · Full-Stack 및 Agent 개발 · 개발자 2명 · 기여도 30%"
+        },
+        {
+          "kind": "text",
+          "text": "Oracle·DBSafer 등 DB 및 보안 제품이 설치된 서버의 상태를 실시간으로 확인하는 모니터링 서비스. PWA로 웹·앱을 지원하고 장애 시 카카오톡으로 알립니다."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "NestJS",
+            "React",
+            "TypeScript",
+            "MUI",
+            "PWA",
+            "Java",
+            "Spring",
+            "MongoDB",
+            "Prometheus",
+            "Grafana",
+            "Keycloak"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "Oracle 및 보안제품용 Java 에이전트 (Windows · Linux · Unix)",
+            "Prometheus & Grafana 기반 모니터링 대시보드",
+            "Keycloak API 기반 사용자 관리",
+            "장애 발생 시 카카오톡 메시지 전송",
+            "AES256 · Bcrypt 기반 라이선스 방식 설계 및 등록 기능",
+            "보고서·에러 알림, 에이전트 관리·임계치 설정 페이지"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcm",
+      "title": "DCM — 기술지원 이력관리 서비스",
+      "blocks": [
+        {
+          "kind": "meta",
+          "text": "데이타뱅크 · 2022.08 ~ 2024.09 · Full-Stack · 개발자 3명 · 기여도 40%"
+        },
+        {
+          "kind": "text",
+          "text": "사내 엔지니어의 점검 및 기술지원 이력을 관리하는 웹 서비스. PWA, 텔레그램 알림, 주간 업무보고 자동화를 지원합니다."
+        },
+        {
+          "kind": "tags",
+          "items": [
+            "React",
+            "TypeScript",
+            "MUI",
+            "PWA",
+            "NestJS",
+            "MySQL",
+            "Telegram Bot API",
+            "Google Calendar API"
+          ]
+        },
+        {
+          "kind": "bullets",
+          "items": [
+            "Spring Boot(Java) API를 NestJS(TypeScript)로 전환",
+            "Spring Security JWT 인증을 NestJS Guards로 재구현",
+            "PWA 모바일 앱 환경 구축 및 MUI 도입",
+            "MySQL Full-text Index로 다중 검색어 검색 및 속도 향상",
+            "텔레그램 봇 알림, 엑셀 생성, nivo 그래프 시각화",
+            "구글 캘린더 API 연동 주간 업무보고 자동화"
+          ]
+        }
+      ]
+    }
+  ]
+}

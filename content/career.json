@@ -1,0 +1,64 @@
+{
+  "id": "career",
+  "title": "경력",
+  "color": "#8b3a3a",
+  "entries": [
+    {
+      "id": "mangocar",
+      "title": "망고카",
+      "blocks": [
+        { "kind": "meta", "text": "2026.08 ~ 2026.11 · 4개월 · 업무혁신팀 매니저 · 웹개발자 (Full-Stack)" },
+        { "kind": "text", "text": "한국 중고차·전기차 수출 플랫폼 운영사. 사내 ERP(백오피스) 풀스택 개발·실서비스 도입과 AI 개발 워크플로우 구축을 담당했습니다." },
+        { "kind": "bullets", "items": [
+          "ERP 실서비스 도입으로 전체 업무 인력의 약 80%가 시스템 활용으로 전환",
+          "Next.js 기반 사내 ERP 풀스택 개발 (Server Actions · Route Handlers)",
+          "기존 Excel 운영 데이터 → ERP DB 마이그레이션",
+          "Jira · Slack · Claude Code 기반 AI 개발 워크플로우 설계 및 구축",
+          "GitHub Actions 기반 Azure CI/CD 구축, NestJS API 서버 분리 (12개 도메인 이관 후 인계)"
+        ] },
+        { "kind": "links", "links": [{ "label": "mangoworldcar.com", "href": "https://mangoworldcar.com/ko" }] }
+      ]
+    },
+    {
+      "id": "nnew",
+      "title": "앤뉴",
+      "blocks": [
+        { "kind": "meta", "text": "2026.03 ~ 2026.06 · 4개월 · 개발팀 연구원 · Backend · 서버관리 · 클라이언트" },
+        { "kind": "text", "text": "UE(Unreal Engine) 스트리밍 서비스와 인테리어 AI 플랫폼 개발사." },
+        { "kind": "bullets", "items": [
+          "UE 스트리밍 서비스 백엔드(Express.js · Redis) 및 로컬 런처 개발",
+          "인테리어 AI 플랫폼 백엔드(Express.js) 및 B2B 파트너 백엔드(NestJS) 개발",
+          "체크리스트 기반 AI(RAG) 인테리어 추천 연동"
+        ] },
+        { "kind": "links", "links": [{ "label": "nview.kr", "href": "https://nview.kr" }] }
+      ]
+    },
+    {
+      "id": "infofla",
+      "title": "인포플라",
+      "blocks": [
+        { "kind": "meta", "text": "2024.10 ~ 2026.02 · 1년 5개월 · AI 개발팀 연구원 · Backend · Agent · SI 개발" },
+        { "kind": "text", "text": "웹 모니터링·업무 자동화(RPA) 솔루션 및 SI 개발사." },
+        { "kind": "bullets", "items": [
+          "Express.js · NestJS 기반 웹 모니터링(ITOMS) 및 자동화 시스템(Selto) 백엔드 개발",
+          "Python 기반 에이전트 설계 및 데이터 처리 로직 개발",
+          "YLAB 정산 시스템 백엔드, AI OCR 백오피스 풀스택 개발"
+        ] },
+        { "kind": "links", "links": [{ "label": "infofla.com", "href": "https://infofla.com/ko/home" }] }
+      ]
+    },
+    {
+      "id": "databank",
+      "title": "㈜데이타뱅크",
+      "blocks": [
+        { "kind": "meta", "text": "2022.06 ~ 2024.09 · 2년 4개월 · SW개발팀 연구원 · 웹개발자 (Full-Stack)" },
+        { "kind": "text", "text": "DB·보안 제품 공급 및 기술지원 전문 기업." },
+        { "kind": "bullets", "items": [
+          "DB/보안제품 서버 모니터링 서비스(HawkEye) 풀스택 및 Java 에이전트 개발",
+          "엔지니어 기술지원 이력관리 서비스(DCM) 풀스택 개발·운영"
+        ] },
+        { "kind": "links", "links": [{ "label": "idatabank.com", "href": "https://www.idatabank.com" }] }
+      ]
+    }
+  ]
+}
